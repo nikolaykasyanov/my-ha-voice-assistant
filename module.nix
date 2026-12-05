@@ -68,7 +68,7 @@ in
     script = ''
       exec ${kapitsa-bin}/bin/kapitsa \
         serve \
-        --model qwen3.5-9b \
+        --model nano-9b \
         --private \
         --port 8001 \
         --api-key "$(cat ${apiKeyFile})" \
