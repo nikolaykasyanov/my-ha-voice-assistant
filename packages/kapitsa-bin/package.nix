@@ -6,11 +6,11 @@
 
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "kapitsa-bin";
-  version = "0.2.39";
+  version = "0.2.43";
 
   src = fetchurl {
     url = "https://github.com/nace-ai/kapitsa/releases/download/v${finalAttrs.version}/kapitsa-${finalAttrs.version}-darwin-arm64.tar.gz";
-    hash = "sha256-YAt5WOluSEZVWNPvsu6YRJFw2RshKmwqngmt5cZVuZw=";
+    hash = "sha256-yPceAJMs3ojuJRzR7YiSA0E1+1H235hbCEUSQGzNuaw=";
   };
 
   # Leave the prebuilt Mach-O binaries untouched (they only link system
